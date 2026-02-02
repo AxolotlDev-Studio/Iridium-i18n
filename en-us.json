@@ -2,5 +2,28 @@
     "_comment": {
         "code": "en-us",
         "name": "English (United States)"
-    }
+    },
+    "turnstile.title": "Checking if you are human",
+    "turnstile.subtitle": "(´。＿。｀)",
+    "turnstile.process.title": "Verifing...",
+    "turnstile.process.subtitle": "(～￣▽￣)～",
+    "turnstile.error.title": "Something went wrong. Please contact support or try again later.",
+    "turnstile.error.subtitle": "Error: {}",
+    "turnstile.success.title": "Verified!",
+    "turnstile.success.subtitle": "o((>ω< ))o",
+    "form.title": "Register an Iridium account",
+    "form.subtitle": "Use your email or third-party provider to continue",
+    "magic.sent": "Magic link sent! Please check your email.",
+    "register.google": "Continue with Google",
+    "register.discord": "Continue with Discord",
+    "register.github": "Continue with GitHub",
+    "divider.email": "or use email",
+    "form.mail": "Email address",
+    "form.password": "Password",
+    "prefer.passwordless": "Prefer passwordless?",
+    "select.magic": "Send Magic Link",
+    "form.continue": "Continue",
+    "send.magic": "Send magic link",
+    "select.password": "Remember your password?",
+    "remember.password": "Back to password"
 }

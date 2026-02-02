@@ -1,0 +1,29 @@
+{
+    "_comment": {
+        "code": "ko",
+        "name": "한국어"
+    },
+    "turnstile.title": "사람인지 확인하는 중입니다",
+    "turnstile.subtitle": "(´。＿。｀)",
+    "turnstile.process.title": "확인 중...",
+    "turnstile.process.subtitle": "(～￣▽￣)～",
+    "turnstile.error.title": "문제가 발생했습니다. 지원팀에 문의하거나 나중에 다시 시도해 주세요.",
+    "turnstile.error.subtitle": "오류: {}",
+    "turnstile.success.title": "확인 완료!",
+    "turnstile.success.subtitle": "o((>ω< ))o",
+    "form.title": "Iridium 계정 등록",
+    "form.subtitle": "이메일 또는 소셜 계정으로 계속하기",
+    "magic.sent": "매직 링크가 전송되었습니다! 이메일을 확인해 주세요.",
+    "register.google": "Google로 계속하기",
+    "register.discord": "Discord로 계속하기",
+    "register.github": "GitHub로 계속하기",
+    "divider.email": "또는 이메일 사용",
+    "form.mail": "이메일 주소",
+    "form.password": "비밀번호",
+    "prefer.passwordless": "비밀번호 없이 로그인하시겠습니까?",
+    "select.magic": "매직 링크 보내기",
+    "form.continue": "계속하기",
+    "send.magic": "매직 링크 보내기",
+    "select.password": "비밀번호가 생각나셨나요?",
+    "remember.password": "비밀번호로 돌아가기"
+}

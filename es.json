@@ -1,0 +1,29 @@
+{
+    "_comment": {
+        "code": "es",
+        "name": "Español"
+    },
+    "turnstile.title": "Verificando si eres humano",
+    "turnstile.subtitle": "(´。＿。｀)",
+    "turnstile.process.title": "Verificando...",
+    "turnstile.process.subtitle": "(～￣▽￣)～",
+    "turnstile.error.title": "Algo salió mal. Contacta con soporte o reintenta más tarde.",
+    "turnstile.error.subtitle": "Error: {}",
+    "turnstile.success.title": "¡Verificado!",
+    "turnstile.success.subtitle": "o((>ω< ))o",
+    "form.title": "Crear una cuenta de Iridium",
+    "form.subtitle": "Usa tu correo o un proveedor externo para continuar",
+    "magic.sent": "¡Enlace mágico enviado! Revisa tu correo.",
+    "register.google": "Continuar con Google",
+    "register.discord": "Continuar con Discord",
+    "register.github": "Continuar con GitHub",
+    "divider.email": "o usa tu correo",
+    "form.mail": "Correo electrónico",
+    "form.password": "Contraseña",
+    "prefer.passwordless": "¿Prefieres sin contraseña?",
+    "select.magic": "Enviar enlace mágico",
+    "form.continue": "Continuar",
+    "send.magic": "Enviar enlace mágico",
+    "select.password": "¿Recuerdas tu contraseña?",
+    "remember.password": "Volver a la contraseña"
+}

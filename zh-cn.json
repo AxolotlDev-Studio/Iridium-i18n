@@ -1,0 +1,29 @@
+{
+    "_comment": {
+        "code": "zh-cn",
+        "name": "简体中文"
+    },
+    "turnstile.title": "正在确认您是否为真人",
+    "turnstile.subtitle": "(´。＿。｀)",
+    "turnstile.process.title": "正在验证...",
+    "turnstile.process.subtitle": "(～￣▽￣)～",
+    "turnstile.error.title": "出错了。请联系支持或稍后再试。",
+    "turnstile.error.subtitle": "错误: {}",
+    "turnstile.success.title": "验证通过！",
+    "turnstile.success.subtitle": "o((>ω< ))o",
+    "form.title": "注册 Iridium 账号",
+    "form.subtitle": "使用您的邮箱或第三方账号继续",
+    "magic.sent": "魔术链接已发送！请检查您的邮箱。",
+    "register.google": "使用 Google 继续",
+    "register.discord": "使用 Discord 继续",
+    "register.github": "使用 GitHub 继续",
+    "divider.email": "或使用邮箱",
+    "form.mail": "电子邮箱地址",
+    "form.password": "密码",
+    "prefer.passwordless": "更喜欢无密码登录？",
+    "select.magic": "发送魔术链接",
+    "form.continue": "继续",
+    "send.magic": "发送魔术链接",
+    "select.password": "记得密码？",
+    "remember.password": "返回密码登录"
+}

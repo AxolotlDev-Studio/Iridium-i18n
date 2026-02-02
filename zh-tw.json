@@ -1,0 +1,29 @@
+{
+    "_comment": {
+        "code": "zh-tw",
+        "name": "繁體中文 (台灣)"
+    },
+    "turnstile.title": "正在檢查您是否為真人",
+    "turnstile.subtitle": "(´。＿。｀)",
+    "turnstile.process.title": "正在驗證...",
+    "turnstile.process.subtitle": "(～￣▽￣)～",
+    "turnstile.error.title": "發生錯誤。請聯繫支援團隊或稍後再試。",
+    "turnstile.error.subtitle": "錯誤代碼：{}",
+    "turnstile.success.title": "驗證成功！",
+    "turnstile.success.subtitle": "o((>ω< ))o",
+    "form.title": "註冊 Iridium 帳戶",
+    "form.subtitle": "使用您的電子郵件或第三方服務商繼續",
+    "magic.sent": "魔術連結已發送！請檢查您的電子郵件。",
+    "register.google": "使用 Google 帳號繼續",
+    "register.discord": "使用 Discord 帳號繼續",
+    "register.github": "使用 GitHub 帳號繼續",
+    "divider.email": "或使用電子郵件",
+    "form.mail": "電子郵件地址",
+    "form.password": "密碼",
+    "prefer.passwordless": "偏好無密碼登入？",
+    "select.magic": "傳送魔術連結",
+    "form.continue": "繼續",
+    "send.magic": "傳送魔術連結",
+    "select.password": "記得您的密碼嗎？",
+    "remember.password": "返回使用密碼"
+}

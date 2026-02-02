@@ -1,0 +1,29 @@
+{
+    "_comment": {
+        "code": "ja",
+        "name": "日本語"
+    },
+    "turnstile.title": "人間であることを確認しています",
+    "turnstile.subtitle": "(´。＿。｀)",
+    "turnstile.process.title": "確認中...",
+    "turnstile.process.subtitle": "(～￣▽￣)～",
+    "turnstile.error.title": "エラーが発生しました。サポートに連絡するか、後でもう一度お試しください。",
+    "turnstile.error.subtitle": "エラー: {}",
+    "turnstile.success.title": "認証されました！",
+    "turnstile.success.subtitle": "o((>ω< ))o",
+    "form.title": "Iridium アカウントを作成",
+    "form.subtitle": "メールアドレスまたは外部サービスで続行",
+    "magic.sent": "マジックリンクを送信しました！メールを確認してください。",
+    "register.google": "Google で続行",
+    "register.discord": "Discord で続行",
+    "register.github": "GitHub で続行",
+    "divider.email": "またはメールアドレスを使用",
+    "form.mail": "メールアドレス",
+    "form.password": "パスワード",
+    "prefer.passwordless": "パスワードなしでログインしますか？",
+    "select.magic": "マジックリンクを送信",
+    "form.continue": "続行",
+    "send.magic": "マジックリンクを送信",
+    "select.password": "パスワードを覚えていますか？",
+    "remember.password": "パスワード入力に戻る"
+}
